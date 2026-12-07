@@ -1,0 +1,20 @@
+{
+  "name": "fast_flights",
+  "package": "fast-flights",
+  "version": "1.0.0",
+  "title": "مكتبة fast_flights — مكتبة fast_flights للغة APL للغة APL",
+  "description": "مكتبة fast_flights للغة APL. كلمات عربية للغة APL تلف حزمة fast_flights.",
+  "entry": "fast_flights_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fast-flights"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fast_flights"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fast_flights"
+}
