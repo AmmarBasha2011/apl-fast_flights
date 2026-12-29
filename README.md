@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fast_flights للغة APL
 
 مكتبة fast_flights للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fast_flights`.
